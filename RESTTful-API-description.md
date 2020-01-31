@@ -95,10 +95,8 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 It is a CRUD-type API, where user can do their "Florida-Man-Challenge".
 (Florida Man challenge is where user googles their birthday and "Florida Man", and get's the first article that is found)
 
-Our API is a efficient way to find a Florida Man -article for ones birthday and it will
-provide happiness for many users.
+Our API is a efficient way to find a Florida Man -articles. It is a really lightweight database with easily modifiable data, which makes methods and database building very simple.
 
-User can also add new memes to the database.
 API is also easily modifiable for other uses, for example Oulu Man -usage, a name day generator, or a diary.
 
 
