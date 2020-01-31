@@ -91,7 +91,7 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 
 ---
 
-:pencil2: *RESTful API description 
+:pencil2: RESTful API description 
 
 The Florida-Man-Generator-API 
 
@@ -147,7 +147,7 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 
-:pencil2: *
+:pencil2: 
 Every day has its own articles, stored as an array of strings.
 The methods
 
@@ -155,7 +155,7 @@ Find a date (get)
 Add a date (to the calendar)
 Add a article to the array (to a date)
 Delete a date (all of arrays)
-Modify an article (..)*
+Modify an article (..)
 
 
 
