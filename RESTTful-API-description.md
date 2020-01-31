@@ -258,7 +258,13 @@ caption_image
 URL: https://api.imgflip.com/caption_image
 Method: POST
 
-With these functions, user is able to get popular memes and caption them.
+The API can be classified as hypertext driven, as the user can get and modify memes.
+The API is used through meme generator client https://imgflip.com/memegenerator. This client
+hides the HTTP commands and makes the use easy for user.
+
+Another similar API to our API is fun generators name generator https://fungenerators.com/api/namegen/
+This API let's user get all supported names or names by category. This API has to GET commands. The arguments
+of the commands define what will be fetched.
 
 
 
