@@ -91,7 +91,15 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 
 ---
 
-:pencil2: *Write here your description*
+:pencil2: *RESTful API description 
+
+The Florida-Man-Generator-API 
+
+The generator API lets user seek for a date, and see which Florida-Man article is stored there.
+If the user is not satisfied with the article, user can modify it or add a new one.
+If the user is really unsatisfied with an article, user can also remove the date, with all of its articles.
+ 
+*
 
 ## Main concepts and relations
 ---
@@ -139,7 +147,15 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 
-:pencil2: *Write here your text and draw the diagram*
+:pencil2: *
+Every day has its own articles, stored as an array of strings.
+The methods
+
+Find a date (get) 
+Add a date (to the calendar)
+Add a article to the array (to a date)
+Delete a date (all of arrays)
+Modify an article (..)*
 
 
 
@@ -236,9 +252,6 @@ URL: https://api.imgflip.com/caption_image
 Method: POST
 
 With these functions, user is able to get popular memes and caption them.
-The API is classifies ad hypertext driven API, since it is used to get hypermedia (the popular memes). Also user is able to add captions to these memes.
-The API is used through meme generator client https://imgflip.com/memegenerator
-This client hides the usage of the API and makes the generation of the meme easy.
 
 
 
