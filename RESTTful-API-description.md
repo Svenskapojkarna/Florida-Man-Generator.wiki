@@ -99,8 +99,7 @@ Our API is a efficient way to find a Florida Man -article for ones birthday and 
 provide happiness for many users.
 
 User can also add new memes to the database.
-API is also easily modifiable for other uses, for example Oulu Man usage 
-For example a name day generator, or a diary.
+API is also easily modifiable for other uses, for example Oulu Man -usage, a name day generator, or a diary.
 
 
 
