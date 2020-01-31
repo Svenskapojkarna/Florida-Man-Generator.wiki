@@ -97,6 +97,9 @@ It is a CRUD-type API, where user can do their "Florida-Man-Challenge".
 
 Our API is a efficient way to find a Florida Man -articles. It is a really lightweight database with easily modifiable data, which makes methods and database building very simple.
 
+Dates are linked to news articles (strings), that can be added or modified.
+Dates can also be added or removed (together with the articles).
+
 API is also easily modifiable for other uses, for example Oulu Man -usage, a name day generator, or a diary.
 
 
