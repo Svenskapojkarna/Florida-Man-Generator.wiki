@@ -91,7 +91,11 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 
 ---
 
-:pencil2: The API
+:pencil2: Florida-Man-Generator-API can be used to store different news articles to dates.
+It is a CRUD-type API, where user can do their "Florida-Man-Challenge".
+(Florida Man challenge is where user googles their birthday and "Florida Man", and get's the first article that is found)
+
+
 
 
 ## Main concepts and relations
