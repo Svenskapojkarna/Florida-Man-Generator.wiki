@@ -224,7 +224,17 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 
 :pencil2: *https://api.imgflip.com/
-A tool to create memes with captions from templates*
+A tool to create memes with captions from templates
+
+get_memes
+URL: https://api.imgflip.com/get_memes
+Method: GET
+
+
+caption_image
+URL: https://api.imgflip.com/caption_image
+Method: POST
+*
 
 
 
