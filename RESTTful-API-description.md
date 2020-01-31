@@ -91,15 +91,8 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 
 ---
 
-:pencil2: RESTful API description 
+:pencil2: The API
 
-The Florida-Man-Generator-API 
-
-The generator API lets user seek for a date, and see which Florida-Man article is stored there.
-If the user is not satisfied with the article, user can modify it or add a new one.
-If the user is really unsatisfied with an article, user can also remove the date, with all of its articles.
- 
-*
 
 ## Main concepts and relations
 ---
@@ -147,7 +140,10 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 
-:pencil2: 
+:pencil2: The generator API lets user seek for a date, and see which Florida-Man article is stored there.
+If the user is not satisfied with the article, user can modify it or add a new one.
+If the user is really unsatisfied with an article, user can also remove the date, with all of its articles.
+
 Every day has its own articles, stored as an array of strings.
 The methods
 
