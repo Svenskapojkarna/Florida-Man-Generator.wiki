@@ -246,7 +246,8 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 
 
-:pencil2: https://api.imgflip.com/
+:pencil2: 
+Another API similar, but with different classification is meme generator API (https://api.imgflip.com/).
 A tool to create memes with captions from templates. This API uses RESTful JSON to get popular memes and add captions to them. The API uses two functions:
 
 get_memes
