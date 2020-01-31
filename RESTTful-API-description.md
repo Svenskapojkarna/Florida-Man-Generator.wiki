@@ -237,6 +237,8 @@ Method: POST
 
 With these functions, user is able to get popular memes and caption them.
 The API is classifies ad hypertext driven API, since it is used to get hypermedia (the popular memes). Also user is able to add captions to these memes.
+The API is used through meme generator client https://imgflip.com/memegenerator
+This client hides the usage of the API and makes the generation of the meme easy.
 
 
 
