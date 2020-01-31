@@ -236,6 +236,7 @@ URL: https://api.imgflip.com/caption_image
 Method: POST
 
 With these functions, user is able to get popular memes and caption them.
+The API is classifies ad hypertext driven API, since it is used to get hypermedia (the popular memes). Also user is able to add captions to these memes.
 
 
 
