@@ -165,7 +165,7 @@ Add a article to the array (to a date)
 Delete a date (all of arrays)
 Modify an article (..)
 
-![Diagram of the API](APIconcept.png)
+![Diagram of the API](APIconsept.png)
 
 ## API uses
 ---
