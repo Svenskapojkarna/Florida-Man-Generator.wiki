@@ -285,7 +285,7 @@ hides the HTTP commands and makes the use easy for user.
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Doing first deadline|Aleksi Hytönen|2h 30min| 
-|||| 
+|First deadline stuff|Markus Oja|2h 30 min| 
 |||| 
 |||| 
 |||| 
