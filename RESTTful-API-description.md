@@ -272,4 +272,9 @@ hides the HTTP commands and makes the use easy for user.
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
-|Doing first deadline|Aleksi Hytönen|2h 30min|
+|:------: |:----------:|:----------------:|
+|||| 
+|||| 
+|||| 
+|||| 
+|||| 
