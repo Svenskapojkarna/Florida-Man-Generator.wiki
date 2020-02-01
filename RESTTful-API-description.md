@@ -163,12 +163,12 @@ The methods
 
 * Add a date (PUT)
 
-* Add a meme to the array (PUT)
+* Add a meme to the array (POST)
 
-* Delete a date (REMOVE)
-* Delete a meme (REMOVE)
+* Delete a date (DELETE)
+* Delete a meme (DELETE)
 
-* Modify a meme(UPDATE)
+* Modify a meme (PATCH)
 
 ![Diagram of the API](APIconsept.png)
 
