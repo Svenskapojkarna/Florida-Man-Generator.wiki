@@ -159,15 +159,15 @@ If the user is really unsatisfied with an article, user can also remove the date
 Every day has its own articles, stored as an array of strings.
 The methods
 
-* Find a date (get) 
+* Find a date (GET) 
 
-* Add a date (to the calendar)
+* Add a date (PUT)
 
-* Add a article to the array (to a date)
+* Add a article to the array (PUT)
 
-* Delete a date (all of arrays)
+* Delete a date (REMOVE)
 
-* Modify an article (..)
+* Modify an article (UPDATE)
 
 ![Diagram of the API](APIconsept.png)
 
