@@ -151,7 +151,8 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 
-:pencil2: The generator API lets user seek for a date, and see which Florida-Man article is stored there.
+:pencil2: 
+The generator API lets user seek for a date, and see which Florida-Man article is stored there.
 If the user is not satisfied with the article, user can modify it or add a new one.
 If the user is really unsatisfied with an article, user can also remove the date, with all of its articles.
 
@@ -164,7 +165,7 @@ Add a article to the array (to a date)
 Delete a date (all of arrays)
 Modify an article (..)
 
-
+![Diagram of the API](APIconcept.png)
 
 ## API uses
 ---
