@@ -247,6 +247,11 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 
 :pencil2: 
+
+Our API is implemented using CRUD approach, so basically any API that manages a database is similar to our API. For example, dummy API is an example API that can be used to testing purposes (http://dummy.restapiexample.com),
+
+The API has five methods, which implements the CRUD approach. Two methods to get all employees or one employee by ID, one method to create an employee, one method to update the employee data and one method to delete an employee. This kind of API could be used in an employee management system, which keeps track of current employees and stores their data to database.
+
 Another API similar, but with different classification is meme generator API (https://api.imgflip.com/).
 A tool to create memes with captions from templates. This API uses RESTful JSON to get popular memes and add captions to them. The API uses two functions:
 
@@ -262,12 +267,6 @@ Method: POST
 The API can be classified as hypertext driven, as the user can get and modify memes.
 The API is used through meme generator client https://imgflip.com/memegenerator. This client
 hides the HTTP commands and makes the use easy for user.
-
-Another similar API to our API is fun generators name generator https://fungenerators.com/api/namegen/
-This API let's user get all supported names or names by category. This API has to GET commands. The arguments
-of the commands define what will be fetched.
-
-
 
 
 ## Resources allocation
