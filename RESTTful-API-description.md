@@ -204,7 +204,13 @@ In this section you can get a maximum of <strong>1.75 points</strong>
 
 
 
-:pencil2: *Write here your text*
+:pencil2: A web interface, where user can input their birthday, and get a Florida Man news headline.
+User can share the URL link to his/her friends.
+Other users can add new articles, when they find funny ones from the internet.
+
+A bot for IRC or Telegram which can send a Florida Man text when the date changes.
+Users can also call the bot to print a new headline.
+
 
 
 
