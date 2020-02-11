@@ -126,7 +126,9 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Date|Integer|1-29|Day of month|Unique|-|
-|Link|String|Max 256(?) chars|Link to the article|-|-| 
+|Link|String|Max 256(?) chars|Link to the article|-|-|
+|Headline|String|Max 128(?) chars|Headline of the article|-|-| 
+|ModTime|String(?)||Modifying date|-|-| 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
