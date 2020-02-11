@@ -115,6 +115,14 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 ||||||| 
 ||||||| 
 
+Table name: January
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Date|Integer|1-31|Day of month|Unique|-|
+|Link|String|Max 256(?) chars|Link to the article|Url|-| 
+||||||| 
+||||||| 
+
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
 ## Database implementation
