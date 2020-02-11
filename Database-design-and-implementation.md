@@ -115,13 +115,11 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 ||||||| 
 ||||||| 
 
-Table name: January
+<strong>Table name: January</strong>
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Date|Integer|1-31|Day of month|Unique|-|
-|Link|String|Max 256(?) chars|Link to the article|Url|-| 
-||||||| 
-||||||| 
+|Link|String|Max 256(?) chars|Link to the article|-|-| 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
@@ -257,7 +255,7 @@ In this section you can get a maximum of <strong>3.0</strong> points.
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Tables to wiki|Markus Oja|| 
 |||| 
 |||| 
 |||| 
