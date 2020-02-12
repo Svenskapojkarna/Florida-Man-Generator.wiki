@@ -105,32 +105,22 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 </details>
 
 ---
-
-:pencil2: *The table can have the following structure*
-
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
-
 <strong>Table name: January</strong>
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Date|Integer|1-31|Day of month|Unique|-|
-|Link|String|Max 256(?) chars|Link to the article|-|-| 
+|Date|Integer|1-31|Day of month|Unique, Not null|-|
+|Link|String|Max 256(?) chars|Link to the article|Nullable|-|
+|Headline|String|Max 128(?) chars|Headline of the article|Not Null|-| 
+|ModTime|DateTime||Modifying date|Nullable|-| 
 
 
 <strong>Table name: February</strong>
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Date|Integer|1-29|Day of month|Unique|-|
-|Link|String|Max 256(?) chars|Link to the article|-|-|
-|Headline|String|Max 128(?) chars|Headline of the article|-|-| 
-|ModTime|String(?)||Modifying date|-|-| 
-
-:pencil2: *Do not forget to include a diagram presenting the relations*
+|Date|Integer|1-29|Day of month|Unique, Not null|-|
+|Link|String|Max 256(?) chars|Link to the article|Nullable|-|
+|Headline|String|Max 128(?) chars|Headline of the article|Not Null|-| 
+|ModTime|DateTime||Modifying date|Nullable|-| 
 
 ## Database implementation
 ---
