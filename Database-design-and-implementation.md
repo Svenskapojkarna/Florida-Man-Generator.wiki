@@ -117,7 +117,7 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 <strong>Table name: February</strong>
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|date|Integer|1-28|Day of month|Unique, Not null|-|
+|date|Integer|1-29|Day of month|Unique, Not null|-|
 |link|String|Max 256(?) chars|Link to the article|Nullable|-|
 |headline|String|Max 128(?) chars|Headline of the article|Not null|-| 
 |modtime|DateTime||Modifying date|Not null|-| 
@@ -255,7 +255,7 @@ In this section you can get a maximum of <strong>3.0</strong> points.
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Tables to wiki|Markus Oja|| 
-|Implementing database|Aleksi Hytönen|3h (WIP)| 
+|Implementing database|Aleksi Hytönen|6h 40min(WIP)| 
 |||| 
 |||| 
 |||| 
