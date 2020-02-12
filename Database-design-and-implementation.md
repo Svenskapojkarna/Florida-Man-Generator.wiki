@@ -108,19 +108,19 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 <strong>Table name: January</strong>
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Date|Integer|1-31|Day of month|Unique, Not null|-|
-|Link|String|Max 256(?) chars|Link to the article|Nullable|-|
-|Headline|String|Max 128(?) chars|Headline of the article|Not Null|-| 
-|ModTime|DateTime||Modifying date|Not null|-| 
+|date|Integer|1-31|Day of month|Unique, Not null|-|
+|link|String|Max 256(?) chars|Link to the article|Nullable|-|
+|headline|String|Max 128(?) chars|Headline of the article|Not null|-| 
+|modtime|DateTime||Modifying date|Not null|-| 
 
 
 <strong>Table name: February</strong>
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Date|Integer|1-29|Day of month|Unique, Not null|-|
-|Link|String|Max 256(?) chars|Link to the article|Nullable|-|
-|Headline|String|Max 128(?) chars|Headline of the article|Not Null|-| 
-|ModTime|DateTime||Modifying date|Not null|-| 
+|date|Integer|1-28|Day of month|Unique, Not null|-|
+|link|String|Max 256(?) chars|Link to the article|Nullable|-|
+|headline|String|Max 128(?) chars|Headline of the article|Not null|-| 
+|modtime|DateTime||Modifying date|Not null|-| 
 
 ## Database implementation
 ---
