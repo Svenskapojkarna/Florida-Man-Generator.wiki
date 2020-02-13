@@ -115,7 +115,7 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 <strong>Table name: AddedArticle</strong>
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|Integer|0<|Id of the article|Primary Key|-|
+|id|Integer||Id of the article|Primary Key|-|
 |link|String|Max 256 chars|Link to the article|Nullable|-|
 |headline|String|Max 128 chars|Headline of the article|Not null|-| 
 |modtime|DateTime||Modifying date|Not null|-| 
