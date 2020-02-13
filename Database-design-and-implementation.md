@@ -273,7 +273,7 @@ In this section you can get a maximum of <strong>3.0</strong> points.
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Tables to wiki|Markus Oja|| 
-|Implementing database|Aleksi Hytönen|6h 40min(WIP)| 
-|||| 
+|Implementing database|Aleksi Hytönen|6h 40min| 
+|Added two new tables to database|Aleksi Hytönen|1h| 
 |||| 
 |||| 
