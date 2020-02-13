@@ -102,7 +102,7 @@ Dates can also be added or removed (together with the articles).
 
 API is also easily modifiable for other uses, for example Oulu Man -usage, a name day generator, or a diary.
 
-![Diagram of the API](APIconsept.png)
+![Diagram of the API](pictures/APIconsept.png)
 
 
 ## Main concepts and relations
@@ -157,6 +157,8 @@ If the user is not satisfied with the article, user can modify it or add a new o
 If the user is really unsatisfied with an article, user can also remove the date, with all of its articles.
 
 Every day has its own articles. If you wish, you can also list all available news articles. You can also add new articles if you wish and you can fetch them by giving your name. You can also search different articles by providind the headline.
+
+![Model of the concept](pictures/conceptmodel.png)
 
 ## API uses
 ---
