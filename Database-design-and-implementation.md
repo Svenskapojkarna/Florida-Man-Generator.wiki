@@ -108,10 +108,18 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 <strong>Table name: Users</strong>
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|Integer|0<|Id of the user|Primary Key|-|
+|id|Integer||Id of the user|Primary Key|-|
 |code|Integer|0 - 9999|Code user can use to save and fetch added articles|Not null, unique|-|
 |name|String|Max 32 chars|Name of the user|Not null|-| 
-|article|Integer|0<|Id of the owned article (if any)|Nullable|Foreign Key| 
+
+<strong>Table name: AddedArticle</strong>
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|Integer|0<|Id of the article|Primary Key|-|
+|link|String|Max 256 chars|Link to the article|Nullable|-|
+|headline|String|Max 128 chars|Headline of the article|Not null|-| 
+|modtime|DateTime||Modifying date|Not null|-| 
+|owner_id|Integer||ID of the creator of the article|Not null|Foreign key to Users| 
 
 <strong>Table name: January</strong>
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
