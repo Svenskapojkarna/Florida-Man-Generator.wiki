@@ -92,7 +92,7 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 ---
 
 :pencil2: Florida-Man-Generator-API can be used to store different news articles to dates.
-It is a CRUD-type API, where user can do their "Florida-Man-Challenge".
+It is an API, where user can do their "Florida-Man-Challenge".
 (Florida Man challenge is where user googles their birthday and "Florida Man", and get's the first article that is found)
 
 Our API is a efficient way to find a Florida Man -articles. It is a really lightweight database with easily modifiable data, which makes methods and database building very simple.
@@ -102,7 +102,7 @@ Dates can also be added or removed (together with the articles).
 
 API is also easily modifiable for other uses, for example Oulu Man -usage, a name day generator, or a diary.
 
-
+![Diagram of the API](APIconsept.png)
 
 
 ## Main concepts and relations
@@ -156,21 +156,7 @@ The generator API lets user seek for a date, and see which Florida-Man article i
 If the user is not satisfied with the article, user can modify it or add a new one.
 If the user is really unsatisfied with an article, user can also remove the date, with all of its articles.
 
-Every day has its own articles, stored as an array of strings.
-The methods
-
-* Get my meme (find a date) (GET) 
-
-* Add a date (PUT)
-
-* Add a meme to the array (POST)
-
-* Delete a date (DELETE)
-* Delete a meme (DELETE)
-
-* Modify a meme (PATCH)
-
-![Diagram of the API](APIconsept.png)
+Every day has its own articles. If you wish, you can also list all available news articles. You can also add new articles if you wish and you can fetch them by giving your name. You can also search different articles by providind the headline.
 
 ## API uses
 ---
