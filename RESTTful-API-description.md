@@ -278,6 +278,6 @@ hides the HTTP commands and makes the use easy for user.
 |:------: |:----------:|:----------------:|
 |Doing first deadline|Aleksi Hytönen|2h 30min| 
 |First deadline stuff|Markus Oja|2h 30 min| 
-|||| 
+|Made changes discussed in the meeting|Aleksi Hytönen|40min| 
 |||| 
 |||| 
