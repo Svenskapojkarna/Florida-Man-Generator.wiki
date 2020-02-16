@@ -138,7 +138,87 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 |headline|String|Max 128 chars|Headline of the article|Not null|-| 
 |modtime|DateTime||Modifying date|Not null|-| 
 
-The months continue as expected.
+<strong>Table name: March</strong>
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|date|Integer|1-31|Day of month|Unique, Not null|-|
+|link|String|Max 256 chars|Link to the article|Nullable|-|
+|headline|String|Max 128 chars|Headline of the article|Not null|-| 
+|modtime|DateTime||Modifying date|Not null|-| 
+
+<strong>Table name: April</strong>
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|date|Integer|1-30|Day of month|Unique, Not null|-|
+|link|String|Max 256 chars|Link to the article|Nullable|-|
+|headline|String|Max 128 chars|Headline of the article|Not null|-| 
+|modtime|DateTime||Modifying date|Not null|-| 
+
+<strong>Table name: May</strong>
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|date|Integer|1-31|Day of month|Unique, Not null|-|
+|link|String|Max 256 chars|Link to the article|Nullable|-|
+|headline|String|Max 128 chars|Headline of the article|Not null|-| 
+|modtime|DateTime||Modifying date|Not null|-| 
+
+<strong>Table name: June</strong>
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|date|Integer|1-30|Day of month|Unique, Not null|-|
+|link|String|Max 256 chars|Link to the article|Nullable|-|
+|headline|String|Max 128 chars|Headline of the article|Not null|-| 
+|modtime|DateTime||Modifying date|Not null|-|
+
+
+<strong>Table name: July</strong>
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|date|Integer|1-31|Day of month|Unique, Not null|-|
+|link|String|Max 256 chars|Link to the article|Nullable|-|
+|headline|String|Max 128 chars|Headline of the article|Not null|-| 
+|modtime|DateTime||Modifying date|Not null|-|  
+
+<strong>Table name: August</strong>
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|date|Integer|1-31|Day of month|Unique, Not null|-|
+|link|String|Max 256 chars|Link to the article|Nullable|-|
+|headline|String|Max 128 chars|Headline of the article|Not null|-| 
+|modtime|DateTime||Modifying date|Not null|-| 
+
+<strong>Table name: September</strong>
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|date|Integer|1-30|Day of month|Unique, Not null|-|
+|link|String|Max 256 chars|Link to the article|Nullable|-|
+|headline|String|Max 128 chars|Headline of the article|Not null|-| 
+|modtime|DateTime||Modifying date|Not null|-| 
+
+<strong>Table name: October</strong>
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|date|Integer|1-31|Day of month|Unique, Not null|-|
+|link|String|Max 256 chars|Link to the article|Nullable|-|
+|headline|String|Max 128 chars|Headline of the article|Not null|-| 
+|modtime|DateTime||Modifying date|Not null|-| 
+
+<strong>Table name: November</strong>
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|date|Integer|1-31|Day of month|Unique, Not null|-|
+|link|String|Max 256 chars|Link to the article|Nullable|-|
+|headline|String|Max 128 chars|Headline of the article|Not null|-| 
+|modtime|DateTime||Modifying date|Not null|-| 
+
+<strong>Table name: December</strong>
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|date|Integer|1-31|Day of month|Unique, Not null|-|
+|link|String|Max 256 chars|Link to the article|Nullable|-|
+|headline|String|Max 128 chars|Headline of the article|Not null|-| 
+|modtime|DateTime||Modifying date|Not null|-| 
+
 
 ## Database implementation
 ---
