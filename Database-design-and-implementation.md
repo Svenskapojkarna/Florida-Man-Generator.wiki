@@ -272,8 +272,8 @@ In this section you can get a maximum of <strong>3.0</strong> points.
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Tables to wiki|Markus Oja|| 
+|Tables to wiki|Markus Oja|1h| 
 |Implementing database|Aleksi Hytönen|6h 40min| 
 |Added two new tables to database|Aleksi Hytönen|1h| 
 |Added tests to cover the new tables|Aleksi Hytönen|1h| 
-|||| 
+|Populating database|Markus Oja|4h| 
