@@ -111,7 +111,7 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 |id|Integer||ID of the entry|Primary Key|-|
 |username|String|Max 32 chars|Name of the user|Unique, Not null|-| 
 
-<strong>Table name: AddedArticle</strong>
+<strong>Table name: AddedArticles</strong>
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|Integer||Id of the entry|Primary Key|-|
