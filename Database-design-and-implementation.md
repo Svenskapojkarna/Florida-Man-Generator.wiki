@@ -124,7 +124,7 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|Integer||ID of the entry|Primary Key|-|
-|date|String||Date of the article|Unique, Not Null|-|
+|date|String|Max 32 chars|Date of the article|Unique, Not Null|-|
 |link|String|Max 256 chars|Link to the article|Nullable|-|
 |headline|String|Max 128 chars|Headline of the article|Not null|-| 
 |modtime|DateTime||Modifying date|Not null|-| 
