@@ -108,9 +108,8 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 <strong>Table name: Users</strong>
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|Integer||Id of the user|Primary Key|-|
-|code|Integer|0 - 9999|Code user can use to save and fetch added articles|Not null, unique|-|
-|name|String|Max 32 chars|Name of the user|Not null|-| 
+|id|Integer||ID of the entry|Primary Key|-|
+|username|String|Max 32 chars|Name of the user|Unique, Not null|-| 
 
 <strong>Table name: AddedArticle</strong>
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
