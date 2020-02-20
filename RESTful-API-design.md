@@ -116,11 +116,11 @@ You can get a maximum of 2.5 points after completing this section.
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
 |article collection|/api/articles/|List all available articles|
-|article item|/api/articles/?{date}|Get article by date|
+|article item|/api/articles/{date}|Get article by date|
 |user collection|/api/users/|Get all users|
-|user item|/api/users/?{username}|Get a user by username|
+|user item|/api/users/{username}|Get a user by username|
 |added article collection|/api/addedarticles|Get all articles added by users|
-|added article item|/api/addedarticles/?{owner}|Get an article created by specific user|
+|added article item|/api/addedarticles/{owner}|Get an article created by specific user|
 
 :pencil2: *Draw here your state machine diagram*
 
