@@ -164,12 +164,12 @@ ___
 
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|Resource Name 1|||||| 
-|Resource Name 2||||||  
-|Resource Name 3||||||  
-|Resource Name 4|||||| 
-|Resource Name 5||||||  
-
+|article collection|X|-|-|-|-| 
+|article item|X|X|-|X|X|  
+|user collection|X|-|-|-|-|  
+|user item|X|X|-|X|X| 
+|added article collection|X|-|-|-|-|
+|added article item|X|X|-|X|X|
 
 
 ## API design
