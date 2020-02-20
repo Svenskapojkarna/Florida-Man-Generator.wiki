@@ -113,13 +113,14 @@ You can get a maximum of 2.5 points after completing this section.
 
 ---
 
-:pencil2: *This table might serve you as a guide*
-
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
-|Resource Name 1       |              |                      |
-|Resource Name 2       |              |                      |
-
+|article collection|/api/articles/|List all available articles|
+|article item|/api/articles/?{date}|Get article by date|
+|user collection|/api/users/|Get all users|
+|user item|/api/users/?{username}|Get a user by username|
+|added article collection|/api/addedarticles|Get all articles added by users|
+|added article item|/api/addedarticle/?{owner}|Get an article created by specific user|
 
 :pencil2: *Draw here your state machine diagram*
 
