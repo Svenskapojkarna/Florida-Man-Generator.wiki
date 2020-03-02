@@ -122,7 +122,8 @@ You can get a maximum of 2.5 points after completing this section.
 |added article collection|/api/addedarticles/|Get all articles added by users|
 |added article item|/api/addedarticles/{owner}/|Get an article created by specific user|
 
-:pencil2: *Draw here your state machine diagram*
+State diagram of the API
+![State diagram of the API](pictures/api_state_diagram.png)
 
 
 
