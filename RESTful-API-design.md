@@ -163,12 +163,12 @@ ___
 
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|article collection|X|-|-|-|-| 
-|article item|X|X|-|X|X|  
-|user collection|X|-|-|-|-|  
-|user item|X|X|-|X|X| 
-|added article collection|X|-|-|-|-|
-|added article item|X|X|-|X|X|
+|article collection|X|X|-|X|X| 
+|article item|X|-|-|-|-|  
+|user collection|X|X|-|X|X|  
+|user item|X|-|-|-|-| 
+|added article collection|X|X|-|X|X|
+|added article item|X|-|-|-|-|
 
 
 ## API design
