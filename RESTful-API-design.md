@@ -299,7 +299,7 @@ You can get a maximum of 8.0 points in this section:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Creating documentation of the API|Aleksi Hytönen|5h| 
 |||| 
 |||| 
 |||| 
