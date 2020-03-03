@@ -119,7 +119,6 @@ You can get a maximum of 2.5 points after completing this section.
 |article item|/api/articles/{date}/|Get article by date|
 |user collection|/api/users/|Get all users|
 |user item|/api/users/{username}/|Get a user by username|
-|user owned article|/api/users/{username}/owned/|Get all added articles owned by user|
 |added article collection|/api/addedarticles/|Get all articles added by users|
 |added article item|/api/addedarticles/{owner}/|Get an article created by specific user|
 
