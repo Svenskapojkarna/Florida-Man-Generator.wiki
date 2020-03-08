@@ -295,7 +295,45 @@ You can get a maximum of 8.0 points in this section:
 
 
 
-:pencil2: *Write here your text*
+:pencil2: <strong>How our API meets REST principles:</strong>
+
+
+<strong>Addressability:</strong>
+Each resource is exposed using its URI:
+    all uris are "global", can be sent, copied...
+
+<strong>Uniform interface:</strong>
+    API uses standard ROA interface for GET, PUT, POST and DELETE.
+    GET is used for...
+
+<strong>Statelessness:</strong>
+    no requests that use "next" or "previous"...
+    All URIs are "global" and stateless
+    Client handles the workflow.
+    Only possible exception is adding article, where the
+    user adding the item should be saved?
+
+<strong>Connectedness:</strong>
+    Resources contain links to other resources.
+    For example...
+
+
+<strong>Client-server:</strong>
+    Server stores and manipulates information.
+    Client takes infromation, and allows user to make modifications
+    to that information.
+
+<strong>Cacheable:</strong>
+    Resources can be cached to improve performance.
+
+<strong>Layered system:</strong>
+    Client can only see the URIs and responses.
+    It cannot see what happens behind the scenes.
+    (there is not much happening there though)
+
+<strong>Code-on-demand:</strong>
+    This is not used in our API. There is no need for downloading
+    code to the client to improve performance.
 
 
 
