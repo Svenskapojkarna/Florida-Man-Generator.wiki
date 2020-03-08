@@ -337,6 +337,6 @@ However there is also nothing in the way if that kind of functionality needs to 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Creating documentation of the API|Aleksi Hytönen|5h| 
-|||| 
-|||| 
+|Adding documention to the Apiary|Markus Oja|5h| 
+|Writing REST conformance to wiki|Markus Oja|1h| 
 |||| 
