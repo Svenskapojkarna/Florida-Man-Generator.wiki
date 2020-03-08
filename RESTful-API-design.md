@@ -120,7 +120,8 @@ You can get a maximum of 2.5 points after completing this section.
 |user collection|/api/users/|Get all users|
 |user item|/api/users/{username}/|Get a user by username|
 |added article collection|/api/addedarticles/|Get all articles added by users|
-|added article item|/api/addedarticles/{owner}/|Get an article created by specific user|
+|added article item|/api/addedarticles/{id}/|Get an added article by id|
+|added article by owner|/api/addedarticles/{owner}/|Get an added article by owner|
 
 State diagram of the API
 ![State diagram of the API](pictures/api_state_diagram.png)
