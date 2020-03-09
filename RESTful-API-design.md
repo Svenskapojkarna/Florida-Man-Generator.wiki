@@ -170,7 +170,7 @@ ___
 |user item|X|X|-|-|X| 
 |added article collection|X|-|-|X|-|
 |added article item|X|X|-|-|X|
-|added article by owner|X|-|-|-|-|
+|added article by owner|X|X|-|-|-|
 
 
 ## API design
