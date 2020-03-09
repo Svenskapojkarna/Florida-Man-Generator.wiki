@@ -119,7 +119,7 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 |link|String|Max 256 chars|Link to the article|Nullable|-|
 |headline|String|Max 128 chars|Headline of the article|Not null|-| 
 |modtime|DateTime||Modifying date|Not null|-| 
-|owner_id|Integer||ID of the creator of the article|Not null|Foreign key to Users.id| 
+|owner_username|String|Max 32 chars|Username of the creator of the article|Not null|Foreign key to Users.username| 
 
 <strong>Table name: Articles</strong>
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
