@@ -202,7 +202,7 @@ In this section you can get a maximum of <strong>12</strong> points:
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Implemented the API|Aleksi Hytönen|15h| 
-|||| 
+|Learning and writing apitest.py|Markus Oja|20h| 
 |||| 
 |||| 
 
