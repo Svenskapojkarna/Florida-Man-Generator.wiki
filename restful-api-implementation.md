@@ -71,10 +71,15 @@ A list of all implemented resources. Consider that not all resources that you ha
 </details>
 
 ---
-
-
-
-:pencil2: *Write here your text*
+|         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
+|:------: |:------:|:-----:|:-------:|:------:|:--------:|
+|article collection|X|-|-|X|-| 
+|article item|X|X|-|-|X|  
+|user collection|X|-|-|X|-|  
+|user item|X|X|-|-|X| 
+|added article collection|X|-|-|X|-|
+|added article item|X|X|-|-|X|
+|added article by owner|X|-|-|-|-|
 
 
 
