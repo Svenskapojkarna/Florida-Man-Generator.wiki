@@ -266,12 +266,31 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ---
 
-:pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
+Landing page<br />
+![](pictures/main_page.PNG)
+
+Find initial articles by date or show all initial articles<br />
+![](pictures/check_initial_article.PNG)
+
+Create a new user and new article for the user<br />
+![](pictures/create_new_article.PNG)
+
+Check articles created by other users<br />
+![](pictures/all_user_created_articles.PNG)
+
+Check articles created by spesific user<br />
+![](pictures/one_user_created_article.PNG)
+
+Edit existing article<br />
+![](pictures/edit_article.PNG)
+
+Create new article for selected user<br />
+![](pictures/create_article_for_user.PNG)
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Implemented and documented the client|Aleksi Hytönen|20h| 
 |||| 
 |||| 
 |||| 
