@@ -169,7 +169,10 @@ You can get a maximum of 1.5 points in this section:
 
 ---
 
-:pencil2: *Add your diagrams here*
+![landing page](pictures/ui_mockup_landing_page.png)
+![Search for articles](pictures/ui_mockup_check_meme.png)
+![Create a new user and article](pictures/ui_mockup_create_article.png)
+![Check user created article](pictures/ui_mockup_user_articles.png)
 
 ### Screen workflow
 
