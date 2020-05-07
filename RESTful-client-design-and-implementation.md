@@ -310,7 +310,7 @@ Create new article for selected user<br />
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Implemented and documented the client|Aleksi Hytönen|20h| 
-|||| 
+|Adding Wiki documentation|Aleksi Hytönen|5h| 
 |||| 
 |||| 
 |||| 
