@@ -80,12 +80,6 @@ Also, the API doesn't store any authentication information about the users.
 To prevent unauthorized access, some sort of authentication needs to be implemented.
 Client is currently looking ugly, so some styling would be nice to make it ore appealing.
 
----
-
-### Markus
-
-
-
 ## Lessons learnt
 
 ---
@@ -124,9 +118,7 @@ Since we did the planning and design before implementation in this course, it wa
 For example, I wasn't sure why the response for POST request needs to be how it is.
 For future projects, it is easier for me to design my API since I now have understanding from implementation side.
 
----
 
-### Markus
 
 
 
@@ -171,9 +163,7 @@ I found the API implementation the most interesting and easiest part of the proj
 Since the design was done before the implementation, it was easy to construct the implementation.
 Most of the knowledge about the programming came from the exercises, so it was easy to reflect to them when writing the code.
 
----
 
-### Markus
 
 
 
@@ -218,10 +208,6 @@ Although I think there is quite much work for just 5 credits and personally I do
 I think the length of the course should be taken into consideration. For example, could it be possible to change the structure, so that there wouldn't be any big course project, but rather having weekly exercises (as they are now, but a few more of them) and weekly individual assignments.
 At least for me this type of work would have suited better. Also, if they would only take one period then it would be even better.
 Otherwise the structure was good. I liked that the design was done before the implementation (even if it caused some trouble for me).
-
----
-
-### Markus
 
 
 ## Resources allocation
