@@ -77,6 +77,15 @@ You can get a maximum of 1.0 points in this section:
 
 ---
 
+Client application is a web application, which allows users to search for Florida Man Articles according to a date.
+The user can create a username for himself and then he/she can create an article.
+User can also edit and delete articles, which are created by him/her.
+User is able to look at other user created articles, but he/she is not able to edit them.
+Purpose of this application is to provide entertaining Florida Man articles from one place.
+Previously, users needed to search these articles using Google, but now he/she can efficiently search for articles.
+RESTful API provides access to database, where articles and users are stored.
+Using the API, client is able to add new articles and users and modify and delete existing entries.
+
 ### Functional requirements
 
 ---
