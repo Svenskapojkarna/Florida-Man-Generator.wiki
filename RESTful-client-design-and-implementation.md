@@ -121,10 +121,17 @@ You can get a maximum of 2.0 points in this section:
 
 ---
 
+![use case diagram](pictures/use_case_diagram.png)
 
-
-:pencil2: *Write here your text*
-
+|**Use case** | **API resource(s)**|
+|:------: |:----------:|
+|Look at user created articles|User collection, Added article collection| 
+|Search Articles|Article collection, Article item|
+|create user|User collection| 
+|Create a new article|Added article collection|
+|Look at my articles|User item, Added article by owner|
+|Edit my article|Added article item|
+|Delete my article|Added article item|
 
 
 ## Client design
